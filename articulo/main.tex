@@ -3,6 +3,15 @@
 % Compilar en TeXstudio: F6 (pdflatex) dos veces
 % Estilo IEEE (como el artículo de Duarte, 2026): Times, carta, dos columnas,
 % secciones en números romanos y referencias numéricas [1].
+
+%====================================================================================================================================================================
+%
+% Articulo elaborado por el:
+%                           Msc. Jesus Molina Cantillo
+% Para obtar el titulo de:
+%                         Especialista en Estadisticas Aplicada 
+%
+%====================================================================================================================================================================
 \documentclass[10pt,letterpaper,twocolumn]{article}
 \usepackage[english,spanish,es-noquoting,es-tabla,es-nodecimaldot]{babel}
 \usepackage[T1]{fontenc}
@@ -107,12 +116,12 @@ Can an External Company's Mock Tests Anticipate Saber 11° Results? A Predictive
 
 %==================  RESUMEN Y ABSTRACT (en la primera columna, negrilla, como IEEE)
 {\fontsize{9}{10.5}\selectfont\bfseries
-\noindent\textit{Resumen}---Contexto: En los años 2025 y 2026, la Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero de Caracolí (Malambo, Atlántico) estableció convenios con una empresa externa para preparar a sus estudiantes para la prueba Saber~11°. La preparación consistió en dos simulacros (S1 y S2) aplicados antes de la prueba oficial, y con sus resultados la institución decidió a quién reforzar. Propósito: Esta investigación evaluó si esa información servía para anticipar el puntaje global oficial (SB11\_GLOBAL, escala 0--500) y para identificar a tiempo a los estudiantes que terminarían en el cuartil inferior de su promoción. Metodología: Con los 97 estudiantes que presentaron las tres pruebas, se entrenaron modelos con el año 2025 (Train, \textit{n}~=~45) y se evaluaron con el año 2026 (Test, \textit{n}~=~52), que no intervino en el ajuste. Resultados: Una regresión lineal con el promedio de S1 y S2 redujo el error medio absoluto de 27,7 puntos (línea base) a 18,1 (IC 95\,\%: 14,6--21,7). Una regresión logística con la misma variable alcanzó en Test un AUC de 0,87 (IC 95\,\%: 0,77--0,95), una sensibilidad de 1,00 (IC 95\,\%: 0,75--1,00) y una exactitud balanceada de 0,83 en el umbral elegido. Frente a la regla que usaba la empresa (nivel I/1), el modelo cometió menos errores de clasificación (prueba exacta de McNemar, \textit{p}~=~0,004) y elevó la especificidad de 0,49 a 0,67. Los modelos más complejos no mejoraron estos resultados y mostraron sobreajuste. Conclusiones: El estudio produjo una regla de tres prioridades (alta, media y baja), aplicable con solo el promedio de los dos simulacros.
+\noindent\textit{Resumen}---Contexto: En los años 2025 y 2026, la Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero de Caracolí (Malambo - Atlántico), estableció convenios con una empresa externa para preparar a sus estudiantes para la prueba Saber~11°. La preparación consistió en dos simulacros (S1 y S2) aplicados antes de la prueba Saber oficial, y con los resultados obtenidos por parte de los estudiantes, la institución decidió a quién debía reforzar. Propósito: Esta investigación evaluó si esa información servía para anticipar el puntaje global oficial (SB11\_GLOBAL, escala 0--500), para identificar a tiempo a los estudiantes que terminarían en el cuartil inferior de su promoción. Metodología: Con los 97 estudiantes que presentaron las tres pruebas, se entrenaron modelos con el año 2025 (Train, \textit{n}~=~45) y se evaluaron con el año 2026 (Test, \textit{n}~=~52), que no intervino en el ajuste. Resultados: Una regresión lineal con el promedio de S1 y S2 redujo el error medio absoluto de 27,7 puntos (línea base) a 18,1 (IC 95\,\%: 14,6--21,7). Una regresión logística con la misma variable alcanzó en Test un AUC de 0,87 (IC 95\,\%: 0,77--0,95), una sensibilidad de 1,00 (IC 95\,\%: 0,75--1,00) y una exactitud balanceada de 0,83 en el umbral elegido. Frente a la regla que usaba la empresa (nivel I/1), el modelo cometió menos errores de clasificación (prueba exacta de McNemar, \textit{p}~=~0,004) y elevó la especificidad de 0,49 a 0,67. Los modelos más complejos no mejoraron estos resultados y mostraron sobreajuste. Conclusiones: El estudio produjo una regla de tres prioridades (alta, media y baja), aplicable con solo el promedio de los dos simulacros.
 
 \textit{Palabras clave}---Saber 11°, simulacros, aprendizaje automático, alerta temprana, validación temporal.
 
 \begin{otherlanguage}{english}
-	\textit{Abstract}---Context: In 2025 and 2026, the Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero school in Caracolí (Malambo, Atlántico) entered into agreements with an external company to prepare its students for the Saber~11° exam. This preparation consisted of two mock tests (S1 and S2) administered before the official exam, and the school used their results to decide which students would receive extra support. Purpose: This research assessed whether that information could anticipate the official global score (SB11\_GLOBAL, 0--500 scale) and identify, in time, the students who would end up in the bottom quartile of their year. Methodology: Using the 97 students who sat all three tests, models were trained on 2025 data (Train, \textit{n}~=~45) and evaluated on 2026 data (Test, \textit{n}~=~52), which was not used for fitting. Results: A linear regression on the average of S1 and S2 reduced the mean absolute error from 27.7 points (baseline) to 18.1 (95\,\% CI: 14.6--21.7). A logistic regression on the same variable reached, on Test, an AUC of 0.87 (95\,\% CI: 0.77--0.95), a sensitivity of 1.00 (95\,\% CI: 0.75--1.00) and a balanced accuracy of 0.83 at the chosen threshold. Compared with the rule used by the company (level I/1), the model made fewer classification errors (exact McNemar test, \textit{p}~=~0.004) and raised specificity from 0.49 to 0.67. More complex models did not improve these results and showed overfitting. Conclusions: The study produced a three-level priority rule (high, medium and low) that can be applied using only the average of the two mock tests.
+	\textit{Abstract}---Context: In 2025 and 2026, the Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero school in Caracolí (Malambo, Atlántico) entered into agreements with an external company to prepare its students for the Saber~11° exam. This preparation consisted of two mock tests (S1 and S2) administered before the official Saber exam, and, based on the results obtained by the students, the school decided which of them should receive extra support. Purpose: This research assessed whether that information could anticipate the official global score (SB11\_GLOBAL, 0--500 scale) and identify, in time, the students who would end up in the bottom quartile of their year. Methodology: Using the 97 students who sat all three tests, models were trained on 2025 data (Train, \textit{n}~=~45) and evaluated on 2026 data (Test, \textit{n}~=~52), which was not used for fitting. Results: A linear regression on the average of S1 and S2 reduced the mean absolute error from 27.7 points (baseline) to 18.1 (95\,\% CI: 14.6--21.7). A logistic regression on the same variable reached, on Test, an AUC of 0.87 (95\,\% CI: 0.77--0.95), a sensitivity of 1.00 (95\,\% CI: 0.75--1.00) and a balanced accuracy of 0.83 at the chosen threshold. Compared with the rule used by the company (level I/1), the model made fewer classification errors (exact McNemar test, \textit{p}~=~0.004) and raised specificity from 0.49 to 0.67. More complex models did not improve these results and showed overfitting. Conclusions: The study produced a three-level priority rule (high, medium and low) that can be applied using only the average of the two mock tests.
 	
 	\textit{Index Terms}---Saber 11°, mock tests, machine learning, early warning, temporal validation.
 \end{otherlanguage}
@@ -121,16 +130,16 @@ Can an External Company's Mock Tests Anticipate Saber 11° Results? A Predictive
 %==================  INTRODUCCIÓN
 \section{Introducción}
 
-La prueba Saber~11° resume el aprendizaje de la educación media en un puntaje global de 0 a 500, en el que Lectura crítica, Matemáticas, Sociales y ciudadanas y Ciencias naturales pesan tres veces más que Inglés \parencite{icfes2026saber11}. Por el peso que tiene en el acceso a la educación superior, muchas instituciones contratan simulacros con el formato del examen. Practicar con pruebas mejora la retención \parencite{roediger2006test}, pero eso no garantiza que el puntaje del simulacro sea una buena señal del resultado oficial.
+La prueba Saber~11° resume el aprendizaje de la educación media en un puntaje global de 0 a 500, en el que Lectura crítica, Matemáticas, Sociales y ciudadanas y Ciencias naturales pesan tres veces más que Inglés \parencite{icfes2026saber11}. La importancia que tiene, en cuanto al acceso a la educación superior, muchas instituciones contratan empresas encargadas de entrenar y aplicar simulacros. Practicar con pruebas mejora la retención \parencite{roediger2006test}, eso no garantiza que el puntaje del simulacro sea una buena señal del resultado oficial.
 
-Esa segunda función, la de anticipar, es la que interesa aquí. La minería de datos educativos ha mostrado que los registros que una institución ya tiene permiten predecir el desempeño y actuar antes \parencite{romero2020educational}, siempre que se defina con precisión qué se predice y cómo se valida \parencite{alyahyan2020predicting}. En Colombia, Timarán-Pereira et~al. \parencite{timaran2019arboles} aplicaron árboles de decisión a un repositorio de resultados de Saber~11° para identificar patrones asociados al buen o mal desempeño de estudiantes de bachillerato. Un sistema de alerta, además, solo es útil si acierta con quienes necesitan apoyo y no marca en exceso a quienes no lo necesitan \parencite{bowers2013dropout}.
+Por otro lado, una de las razones fuerte es la de anticipar, y es la que nos interesa en nuestra investigación. La minería de datos educativos ha mostrado que los registros que una institución ya tiene permiten predecir el desempeño y actuar antes \parencite{romero2020educational}, siempre que se defina con precisión qué se predice y cómo se valida \parencite{alyahyan2020predicting}. En Colombia, Timarán-Pereira et~al. \parencite{timaran2019arboles} aplicaron árboles de decisión a un repositorio de resultados de Saber~11° para identificar patrones asociados al buen o mal desempeño de estudiantes de bachillerato. Un sistema de alerta, además, solo es útil si acierta con quienes necesitan apoyo y no marca en exceso a quienes no lo necesitan \parencite{bowers2013dropout}.
 
-En la I.E.T.A. Juan Domínguez Romero de Caracolí, la empresa entrega con cada simulacro un nivel de desempeño (I/1, M/2 o S/3). Hasta ahora nadie había comprobado si esos puntajes y niveles anticipan bien el resultado oficial. Este documento responde dos preguntas: (1) ¿qué tan bien estiman los simulacros el puntaje global de Saber~11°?, y (2) ¿qué regla de decisión permite a la institución priorizar el refuerzo con menos errores que la clasificación de la empresa? El objetivo es construir y validar, con datos de la propia institución, un modelo que responda ambas preguntas y que pueda traducirse en una regla de decisión aplicable por el colegio. La variable objetivo es SB11\_GLOBAL.
+En la I.E.T.A. Juan Domínguez Romero de Caracolí, la empresa entrega el resultado de cada simulacro de acuerdo al nivel de desempeño (I/1, M/2 o S/3). Hasta ahora nadie había comprobado si esos puntajes y niveles anticipan bien el resultado oficial. Esta investigación responde dos preguntas: (1) ¿qué tan bien estiman los simulacros el puntaje global de Saber~11°?, y (2) ¿qué regla de decisión permite a la institución priorizar el refuerzo con menos errores que la clasificación de la empresa? El propósito es construir y validar, con datos de la propia institución, un modelo que responda ambas preguntas y que pueda traducirse en una regla de decisión aplicable por la institución educativa. La variable objetivo es SB11\_GLOBAL.
 
 %==================  DATOS
 \section{Datos y síntesis del análisis exploratorio}
 
-Se usaron las bases de modelado anonimizadas de 2025 y 2026, con una fila por estudiante y tres mediciones en orden temporal: S1, S2 y Saber~11°. El análisis principal incluye los 97 estudiantes con las tres pruebas observadas; los 15 que faltaron a un simulacro se reservaron para un análisis de sensibilidad. De todo el análisis exploratorio se seleccionaron tres gráficos, porque son los que explican las decisiones del modelo.
+Para el análisis se emplearon las bases de modelos previamente anonimizadas 2025 y 2026, con una fila por estudiante y tres mediciones en orden temporal: S1, S2 y Saber~11°. El análisis principal incluye los 97 estudiantes con las tres pruebas observadas; los 15 que faltaron a un simulacro fueron reservados para un análisis de sensibilidad. Por consiguiente el análisis exploratorio se puede evidenciar en los tres gráficos, porque son los que explican las decisiones del modelo.
 
 \begin{figure*}[!t]
     \centering
@@ -139,7 +148,7 @@ Se usaron las bases de modelado anonimizadas de 2025 y 2026, con una fila por es
     \label{fig:distribucion}
 \end{figure*}
 
-\textit{La variable objetivo y la necesidad de calibrar.} La figura~\ref{fig:distribucion} muestra dos hechos. Primero, SB11\_GLOBAL tiene una distribución casi simétrica y medias muy parecidas en los dos años (232,6 y 234,5; \textit{t} de Welch~=~$-0{,}25$, \textit{p}~=~0,80), lo que permite entrenar con un año y evaluar con el otro. Segundo, los simulacros quedan entre 22 y 30 puntos por debajo del resultado oficial. Por eso el puntaje bruto del simulacro no puede usarse como estimación: hace falta un modelo que lo calibre.
+\textit{La variable objetivo y la necesidad de calibrar.} En la figura~\ref{fig:distribucion} se observan dos hechos. Primero, SB11\_GLOBAL tiene una distribución casi simétrica y medias muy parecidas en los dos años (232,6 y 234,5; \textit{t} de Welch~=~$-0{,}25$, \textit{p}~=~0,80), lo que permite entrenar con un año y evaluar con el otro. Segundo, los simulacros quedan entre 22 y 30 puntos por debajo del resultado oficial. Por eso el puntaje bruto del simulacro no puede usarse como estimación: hace falta un modelo que lo calibre.
 
 \begin{figure}[!t]
     \centering
@@ -159,7 +168,7 @@ Se usaron las bases de modelado anonimizadas de 2025 y 2026, con una fila por es
 
 \textit{La regla actual y la tarea de clasificación.} La figura~\ref{fig:nivel} muestra que los niveles de la empresa ordenan a los estudiantes, pero el nivel I/1 agrupa a casi dos de cada tres y mezcla puntajes oficiales de 167 a 303. Esa clasificación es la regla experta que el modelo debe superar. También muestra que quienes faltaron a un simulacro obtuvieron 23 puntos menos (\textit{d}~=~$-0{,}62$), por lo que la inasistencia se trata como una alerta adicional y no se borra del análisis.
 
-\textit{Consideraciones éticas.} El tratamiento de los datos se ajustó a la Ley Estatutaria 1581 de 2012 sobre protección de datos personales \parencite{ley1581}, en particular a sus principios de finalidad, acceso y circulación restringida, seguridad y confidencialidad. Como la mayoría de los estudiantes de grado 11° son menores de edad, se atendió además la protección reforzada que esa ley establece para los datos de niños, niñas y adolescentes. Los nombres se reemplazaron por códigos (E001, E002, \ldots) antes del análisis; la tabla que vincula códigos y nombres quedó bajo custodia de la institución y no se distribuyó. Los resultados se informan solo de forma agregada y ningún dato individual se publica. El rector de la institución avaló el uso de los datos en esta investigación, con la condición de que no apareciera el nombre de ningún estudiante; por eso las bases que acompañan el artículo solo contienen códigos.
+\textit{Consideraciones éticas.} El tratamiento de los datos se ajustó a la Ley Estatutaria 1581 de 2012 sobre protección de datos personales \parencite{ley1581}, en particular a sus principios de finalidad, acceso y circulación restringida, seguridad y confidencialidad. Como la mayoría de los estudiantes de grado 11° son menores de edad, se atendió además la protección reforzada que esa ley establece para los datos de niños, niñas y adolescentes. Los nombres se reemplazaron por códigos (E001, E002, \ldots) antes del análisis; la tabla que vincula códigos y nombres quedó bajo custodia de la institución y no se distribuyó. Los resultados se informan solo de forma agregada y ningún dato individual se publica. El rector de la institución avaló el uso de los datos en esta investigación, con la condición de que no apareciera el nombre de ningún estudiante; por eso las bases que acompañan la investigación solo contienen códigos.
 
 %==================  METODOLOGÍA
 \section{Metodología}
@@ -172,14 +181,14 @@ Conviene distinguir las dos tareas. El puntaje global no se clasifica: se estima
 
 \subsection{Separación de los datos}
 
-La división fue temporal: Train~=~año 2025 (\textit{n}~=~45; 46,4\,\%) y Test~=~año 2026 (\textit{n}~=~52; 53,6\,\%). Se prefirió a una partición aleatoria porque reproduce el uso real del modelo (aprender con una promoción y aplicarlo a la siguiente) y evita que estudiantes de un mismo año queden repartidos entre entrenamiento y prueba \parencite{hastie2009elements,kaufman2012leakage}. El conjunto Test solo se usó para la evaluación final. Dentro de Train:
+La división fue temporal: Train~=~año 2025 (\textit{n}~=~45; 46,4\,\%) y Test~=~año 2026 (\textit{n}~=~52; 53,6\,\%). Se decidió por esta división en lugar de una partición aleatoria porque reproduce el uso real del modelo (aprender con una promoción y aplicarlo a la siguiente) y evita que estudiantes de un mismo año queden repartidos entre entrenamiento y prueba \parencite{hastie2009elements,kaufman2012leakage}. El conjunto Test solo se usó para la evaluación final. Dentro de Train:
 
 \begin{itemize}
     \item los hiperparámetros se ajustaron con validación cruzada repetida (5 pliegues $\times$ 3 repeticiones; estratificada en clasificación);
     \item los umbrales de decisión se eligieron con probabilidades fuera de pliegue (validación cruzada estratificada de 5 pliegues), sin mirar Test.
 \end{itemize}
 
-Como comprobaciones de robustez se repitió el análisis en sentido inverso (Train 2026~$\rightarrow$~Test 2025) y se incluyeron los 15 estudiantes con un simulacro faltante (Train \textit{n}~=~57, Test \textit{n}~=~55).
+Como las comprobaciones de robustez se repitieron al análisis en sentido inverso (Train 2026~$\rightarrow$~Test 2025) y se incluyeron los 15 estudiantes con un simulacro faltante (Train \textit{n}~=~57, Test \textit{n}~=~55).
 
 \subsection{Algoritmos}
 
@@ -218,7 +227,8 @@ En regresión se reportan el error medio absoluto (MAE, en puntos de la escala),
 
 \subsection{Interpretabilidad}
 
-Para entender qué impulsa las predicciones se usaron tres recursos: los coeficientes del modelo lineal y de la regresión logística, con sus intervalos de confianza y valores \textit{p}, estimados en Train sin penalización; los coeficientes de Ridge con las diez áreas estandarizadas, que indican el peso de cada área; y la traducción de los umbrales de probabilidad a valores del promedio de los simulacros, que convierte el modelo en una regla explícita.
+Para entender qué es lo que impulsa las predicciones se usaron tres recursos: los coeficientes del modelo lineal y de la regresión logística, con sus intervalos de confianza y valores \textit{p}, estimados en Train sin penalización; los coeficientes de Ridge con las diez áreas estandarizadas, que indican el peso de cada área; y la traducción de los umbrales de probabilidad a valores del promedio de los simulacros, que convierte el modelo en una regla explícita.
+
 El código, las bases anonimizadas y la herramienta de priorización están disponibles en \url{https://github.com/uajesusmc/prediccion-saber11-simulacros}.
 
 %==================  RESULTADOS
@@ -284,7 +294,7 @@ El modelo con las diez áreas permite ver qué impulsa la predicción (tabla~\re
 
 \subsection{Regla de prioridades}
 
-Como el modelo usa una sola variable, cada umbral de probabilidad equivale a un valor de $\bar{S}$, lo que convierte el modelo en una regla explícita (Anexo~B). Las métricas de la sección IV-A se calcularon con el umbral de decisión, que separa a quienes reciben refuerzo ($\bar{S} \leq 202{,}4$) de quienes no. Las prioridades alta y media solo dividen en dos niveles a esos mismos estudiantes reforzados:
+Este modelo usa una sola variable, cada umbral de probabilidad equivale a un valor de $\bar{S}$, lo que convierte el modelo en una regla explícita (Anexo~B). Las métricas de la sección IV-A se calcularon con el umbral de decisión, que separa a quienes reciben refuerzo ($\bar{S} \leq 202{,}4$) de quienes no. Las prioridades alta y media solo dividen en dos niveles a esos mismos estudiantes reforzados:
 
 \begin{itemize}
     \item \textit{Prioridad alta:} $\bar{S} \leq 182{,}5$ (refuerzo intensivo).
@@ -299,11 +309,11 @@ En Test, la regla asignó 17 estudiantes a prioridad alta, 9 a media y 26 a baja
 
 \subsection{¿Anticipan los simulacros el resultado oficial?}
 
-El objetivo era saber si los simulacros que la institución contrata sirven para anticipar Saber~11°. Sí sirven, pero no tal como los entrega la empresa: su puntaje bruto queda entre 22 y 30 puntos por debajo del oficial, y usarlo directamente produce un error mayor que el de predecir la media (MAE de 33,5 frente a 27,7). Una vez calibrados, el error baja a 18,1 puntos. Este error es útil para ordenar a los estudiantes y priorizarlos, pero no para anunciarle a cada uno un puntaje exacto: con un RMSE de 22,4 en Test, la predicción individual puede desviarse varias decenas de puntos.
+El objetivo principal fue la indagación y efectos de anticipar Saber~11° de los simulacros contratados por la institución. Sí sirven, pero no tal como los entrega la empresa: su puntaje bruto queda entre 22 y 30 puntos por debajo del oficial, y usarlo directamente produce un error mayor que el de predecir la media (MAE de 33,5 frente a 27,7). Una vez calibrados, el error baja a 18,1 puntos. Este error es útil para ordenar a los estudiantes y priorizarlos, pero no para anunciarle a cada uno un puntaje exacto: con un RMSE de 22,4 en Test, la predicción individual puede desviarse varias decenas de puntos.
 
 \subsection{¿Prioriza mejor el modelo que la regla actual?}
 
-El proceso que hoy sigue la institución, reforzar a quienes la empresa clasifica en el nivel I/1, es el antecedente directo de este trabajo y la referencia con la que se comparó el modelo. Ese nivel agrupa a casi dos de cada tres estudiantes y marcó como \enquote{en riesgo} a 20 de los 39 que no lo estaban. El modelo cubrió a los 13 estudiantes en riesgo, frente a 11 de la regla, con 5 cupos de refuerzo menos (26 frente a 31). La diferencia no se explica por azar: en la comparación pareada, el modelo acertó en 9 casos en que la regla falló y nunca ocurrió lo contrario (\textit{p}~=~0,004). Para el colegio, esto significa reforzar a menos estudiantes que no lo necesitan sin dejar por fuera a quienes sí.
+El proceso que hoy sigue la institución, reforzar a quienes la empresa clasifica en el nivel I/1, es el antecedente directo de este trabajo y la referencia con la que se comparó el modelo. Este nivel agrupa a casi dos de cada tres estudiantes y marcó como \enquote{en riesgo} a 20 de los 39 que no lo estaban. El modelo cubrió a los 13 estudiantes en riesgo, frente a 11 de la regla, con 5 cupos de refuerzo menos (26 frente a 31). La diferencia no se explica por azar: en la comparación pareada, el modelo acertó en 9 casos en que la regla falló y nunca ocurrió lo contrario (\textit{p}~=~0,004). Para la institución, esto significa reforzar a menos estudiantes que no lo necesitan sin dejar por fuera a quienes sí.
 
 \subsection{Simplicidad frente a complejidad}
 
@@ -311,7 +321,7 @@ Un modelo con una sola variable igualó el AUC de los modelos con diez áreas y 
 
 \subsection{Relación con los antecedentes}
 
-El hallazgo de que el desempeño previo predice el resultado coincide con la literatura que identifica el rendimiento académico anterior como uno de los predictores más usados del éxito académico \parencite{alyahyan2020predicting}. Frente a trabajos colombianos que explican el desempeño en Saber~11° con factores del estudiante y su entorno \parencite{timaran2019arboles}, este estudio usa una información distinta, disponible meses antes de la prueba y ya pagada por la institución, y la valida en un año que el modelo no vio. Las métricas no son directamente comparables, porque cambian la población, la variable objetivo y la forma de validar. En cuanto al uso como alerta temprana, la precisión del modelo (0,50) indica que la mitad de los estudiantes reforzados no terminó en el cuartil inferior; ese costo es el que advierte la literatura sobre sistemas de alerta \parencite{bowers2013dropout}, y aquí se aceptó de forma explícita al fijar la relación de costos de 3 a 1. Por último, el estudio no mide si practicar con simulacros mejora el aprendizaje \parencite{roediger2006test}; solo evalúa el valor de sus puntajes como señal.
+El hallazgo de que el desempeño previo predice el resultado coincide con la literatura que identifica el rendimiento académico anterior como uno de los predictores más usados del éxito académico \parencite{alyahyan2020predicting}. Frente a trabajos colombianos que explican el desempeño en Saber~11° con factores del estudiante y su entorno \parencite{timaran2019arboles}, esta investigación usa una información distinta, disponible meses antes de la prueba y ya pagada por la institución, y la valida en un año que el modelo no vio. Las métricas no son directamente comparables, porque cambian la población, la variable objetivo y la forma de validar. En cuanto al uso como alerta temprana, la precisión del modelo (0,50) indica que la mitad de los estudiantes reforzados no terminó en el cuartil inferior; ese costo es el que advierte la literatura sobre sistemas de alerta \parencite{bowers2013dropout}, y aquí se aceptó de forma explícita al fijar la relación de costos de 3 a 1. Por último, la investigación no mide si practicar con simulacros mejora el aprendizaje \parencite{roediger2006test}; solo evalúa el valor de sus puntajes como señal.
 
 \subsection{Limitaciones}
 
@@ -327,10 +337,6 @@ Los resultados provienen de dos años de una sola institución, con unos 50 estu
     \item \textit{Calidad de los simulacros.} S2 concentra la información predictiva, y Lectura crítica es el área que más aporta, mientras que S1 añade poco una vez se conoce S2. Para la institución, esto sugiere pedirle a la empresa que S1 tenga mayor alineación con la prueba oficial o usarlo solo como alerta preliminar.
     \item \textit{Alcance y trabajo futuro.} La evidencia es local y los intervalos son amplios. El siguiente paso es aplicar la regla al año 2027 antes de conocer el resultado oficial y contrastarla después (validación prospectiva), recalibrar los cortes cada año con los nuevos datos y evaluar la calibración de las probabilidades.
 \end{enumerate}
-
-%==================  DECLARACIÓN DE USO DE IA
-\vspace{4pt}
-\noindent\textit{Declaración de uso de inteligencia artificial.} Durante la preparación de este artículo, el autor usó un asistente de inteligencia artificial para revisar el estilo, la coherencia y la pertinencia del texto, apoyar la redacción de algunos pasajes, traducir el resumen al inglés, maquetar el documento en LaTeX y escribir parte del código de análisis que calcula los intervalos de confianza, el \textit{bootstrap} y la prueba de McNemar. El autor definió el diseño del estudio, verificó los cálculos, revisó y editó todo el contenido, y asume plena responsabilidad por él.
 
 %==================  REFERENCIAS (numeradas en orden de aparición)
 \renewcommand{\refname}{\normalfont\scshape\normalsize\centering Referencias}
@@ -583,5 +589,43 @@ La tabla~\ref{tb:clasificacion} compara los clasificadores y la figura~\ref{fig:
 \subsection*{C-4. Reproducibilidad}
 
 Las cifras de este documento se generan con el cuaderno \texttt{Anexo\_tecnico\_modelo\_Saber11.ipynb}, que lee las dos bases de modelado anonimizadas y fija la semilla aleatoria en 2025. Los intervalos de confianza, el \textit{bootstrap} y la prueba de McNemar se calculan con el script \texttt{incertidumbre\_bootstrap\_mcnemar.py}, que reproduce las predicciones de cada estudiante a partir de las mismas bases, y los coeficientes de la sección IV-B, con \texttt{interpretabilidad\_coeficientes.py}.
+
+\section*{Anexo D. Siglas y abreviaturas}
+\markboth{Anexo D}{Anexo D}
+\setcounter{table}{0}\renewcommand{\thetable}{D-\Roman{table}}
+
+La tabla~\ref{tb:siglas} reúne las siglas y los símbolos que aparecen en el artículo, en orden alfabético.
+
+\begin{table}[!t]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{0.24\columnwidth} >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Sigla o símbolo} & \textbf{Significado} \\
+\midrule
+AUC & Área bajo la curva ROC (\textit{area under the curve}). \\
+AUC-PR & Área bajo la curva precisión--sensibilidad (\textit{precision--recall}). \\
+F1 & Media armónica de la precisión y la sensibilidad. \\
+I.E.T.A. & Institución Educativa Técnica Agrícola. \\
+I/1, M/2, S/3 & Niveles de desempeño que la empresa asigna en cada simulacro. \\
+IC 95\,\% & Intervalo de confianza del 95\,\%. \\
+ICFES & Instituto Colombiano para la Evaluación de la Educación. \\
+IEEE & \textit{Institute of Electrical and Electronics Engineers}; formato del artículo. \\
+L2 & Penalización por la suma de los coeficientes al cuadrado (regresión Ridge y logística L2). \\
+MAE & Error medio absoluto (\textit{mean absolute error}), en puntos. \\
+RMSE & Raíz del error cuadrático medio (\textit{root mean squared error}). \\
+ROC & Curva característica operativa del receptor (\textit{receiver operating characteristic}). \\
+$R^2$ & Coeficiente de determinación. \\
+S1, S2 & Simulacro 1 y simulacro 2 de la empresa externa. \\
+$\bar{S}$ & Promedio de los puntajes globales de S1 y S2. \\
+SB11\_GLOBAL & Puntaje global oficial de Saber~11° (escala 0--500); variable objetivo. \\
+Train, Test & Datos de entrenamiento (año 2025) y de evaluación (año 2026). \\
+VIF & Factor de inflación de la varianza (\textit{variance inflation factor}). \\
+\bottomrule
+\end{tabularx}
+\caption{Siglas y abreviaturas usadas en el artículo.}
+\label{tb:siglas}
+\end{table}
 
 \end{document}
