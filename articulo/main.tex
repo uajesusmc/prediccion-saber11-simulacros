@@ -118,12 +118,12 @@ Can an External Company's Mock Tests Anticipate Saber 11° Results? A Predictive
 
 %==================  RESUMEN Y ABSTRACT (en la primera columna, negrilla, como IEEE)
 {\fontsize{9}{10.5}\selectfont\bfseries
-\noindent\textit{Resumen}---Contexto: En los años 2025 y 2026, la Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero de Caracolí (Malambo - Atlántico), estableció convenios con una empresa externa para preparar a sus estudiantes para la prueba Saber~11°. La preparación consistió en dos simulacros (S1 y S2) aplicados antes de la prueba Saber oficial, y con los resultados obtenidos por parte de los estudiantes, la institución decidió a quién debía reforzar. Propósito: Esta investigación evaluó si esa información servía para anticipar el puntaje global oficial (SB11\_GLOBAL, escala 0--500), para identificar a tiempo a los estudiantes que terminarían en el cuartil inferior de su promoción. Metodología: Con los 97 estudiantes que presentaron las tres pruebas, se entrenaron modelos con el año 2025 (Train, \textit{n}~=~45) y se evaluaron con el año 2026 (Test, \textit{n}~=~52), que no intervino en el ajuste. Resultados: Una regresión lineal con el promedio de S1 y S2 redujo el error medio absoluto de 27,7 puntos (línea base) a 18,1 (IC 95\,\%: 14,6--21,7). Una regresión logística con la misma variable alcanzó en Test un AUC de 0,87 (IC 95\,\%: 0,77--0,95), una sensibilidad de 1,00 (IC 95\,\%: 0,75--1,00) y una exactitud balanceada de 0,83 en el umbral elegido. Frente a la regla que usaba la empresa (nivel I/1), el modelo cometió menos errores de clasificación (prueba exacta de McNemar, \textit{p}~=~0,004) y elevó la especificidad de 0,49 a 0,67. Los modelos más complejos no mejoraron estos resultados y mostraron sobreajuste. Conclusiones: El estudio produjo una regla de tres prioridades (alta, media y baja), aplicable con solo el promedio de los dos simulacros.
+\noindent\textit{Resumen}---Contexto: En los años 2025 y 2026, la Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero de Caracolí (Malambo - Atlántico), estableció convenios con una empresa externa para preparar a sus estudiantes para la prueba Saber~11°. La preparación consistió en tres pruebas: dos simulacros (S1 y S2), aplicados antes de la prueba Saber oficial, y la propia prueba Saber~11°. Con los resultados de los simulacros, la institución estableció criterios para reforzar a los estudiantes de más bajo rendimiento. Propósito: Esta investigación evaluó si esa información servía para dos tareas. En la regresión, el objetivo fue anticipar el puntaje global oficial (SB11\_GLOBAL, escala 0--500); en la clasificación, el objetivo fue identificar a tiempo a los estudiantes que terminarían en el cuartil inferior de Saber~11° de su promoción (riesgo~=~1). Metodología: Con los 97 estudiantes que presentaron las tres pruebas se entrenaron modelos con el año 2025 (Train, \textit{n}~=~45) y se evaluaron con el año 2026 (Test, \textit{n}~=~52). Resultados: Para estimar el puntaje, una regresión lineal con el promedio de S1 y S2 redujo el error medio absoluto de 33,5 puntos (puntaje bruto de S2) a 18,1 (IC 95\,\%: 14,6--21,7). Para identificar el riesgo, definido como quedar o no en el cuartil inferior, una regresión logística con la misma variable alcanzó en Test un AUC de 0,87 (IC 95\,\%: 0,77--0,95), una sensibilidad de 1,00 (IC 95\,\%: 0,75--1,00) y una exactitud balanceada de 0,83 en el umbral elegido. Frente al criterio que usaba la empresa, la regresión logística con el promedio de S1 y S2 cometió menos errores de clasificación (prueba exacta de McNemar, \textit{p}~<~0,01) y elevó la especificidad de 0,49 a 0,67. Los modelos más complejos no mejoraron estos resultados y mostraron sobreajuste. Conclusiones: Los simulacros sí anticipan el puntaje global de Saber~11°, pero solo después de calibrarlos, porque su puntaje bruto lo subestima. Para priorizar el refuerzo, el estudio produjo una estrategia con tres prioridades de acción (en 2026: alta, 33\,\%; media, 17\,\%; y baja, 50\,\%) para los estudiantes, semanas antes de presentar la prueba Saber~11°, a partir de los dos simulacros. Esta estrategia se aplica con solo el promedio de ambos y mostró resultados favorables frente al criterio de la empresa, aunque, con 13 estudiantes en riesgo, la evidencia estadística todavía es limitada y debe confirmarse con más estudiantes.
 
 \textit{Palabras clave}---Saber 11°, simulacros, aprendizaje automático, alerta temprana, validación temporal.
 
 \begin{otherlanguage}{english}
-	\textit{Abstract}---Context: In 2025 and 2026, the Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero school in Caracolí (Malambo, Atlántico) entered into agreements with an external company to prepare its students for the Saber~11° exam. This preparation consisted of two mock tests (S1 and S2) administered before the official Saber exam, and, based on the results obtained by the students, the school decided which of them should receive extra support. Purpose: This research assessed whether that information could anticipate the official global score (SB11\_GLOBAL, 0--500 scale) and identify, in time, the students who would end up in the bottom quartile of their year. Methodology: Using the 97 students who sat all three tests, models were trained on 2025 data (Train, \textit{n}~=~45) and evaluated on 2026 data (Test, \textit{n}~=~52), which was not used for fitting. Results: A linear regression on the average of S1 and S2 reduced the mean absolute error from 27.7 points (baseline) to 18.1 (95\,\% CI: 14.6--21.7). A logistic regression on the same variable reached, on Test, an AUC of 0.87 (95\,\% CI: 0.77--0.95), a sensitivity of 1.00 (95\,\% CI: 0.75--1.00) and a balanced accuracy of 0.83 at the chosen threshold. Compared with the rule used by the company (level I/1), the model made fewer classification errors (exact McNemar test, \textit{p}~=~0.004) and raised specificity from 0.49 to 0.67. More complex models did not improve these results and showed overfitting. Conclusions: The study produced a three-level priority rule (high, medium and low) that can be applied using only the average of the two mock tests.
+	\textit{Abstract}---Context: In 2025 and 2026, the Institución Educativa Técnica Agrícola (I.E.T.A.) Juan Domínguez Romero school in Caracolí (Malambo, Atlántico) entered into agreements with an external company to prepare its students for the Saber~11° exam. This preparation involved three tests: two mock tests (S1 and S2), administered before the official Saber exam, and the Saber~11° exam itself. Based on the mock test results, the school established criteria to support the lowest-performing students. Purpose: This research assessed whether that information was useful for two tasks. In regression, the target was the official global score (SB11\_GLOBAL, 0--500 scale); in classification, the target was to identify, in time, the students who would end up in the bottom Saber~11° quartile of their year (risk~=~1). Methodology: Using the 97 students who sat all three tests, models were trained on 2025 data (Train, \textit{n}~=~45) and evaluated on 2026 data (Test, \textit{n}~=~52). Results: To estimate the score, a linear regression on the average of S1 and S2 reduced the mean absolute error from 33.5 points (raw S2 score) to 18.1 (95\,\% CI: 14.6--21.7). To identify risk, defined as ending up or not in the bottom quartile, a logistic regression on the same variable reached, on Test, an AUC of 0.87 (95\,\% CI: 0.77--0.95), a sensitivity of 1.00 (95\,\% CI: 0.75--1.00) and a balanced accuracy of 0.83 at the chosen threshold. Compared with the criterion used by the company, the logistic regression on the average of S1 and S2 made fewer classification errors (exact McNemar test, \textit{p}~<~0.01) and raised specificity from 0.49 to 0.67. More complex models did not improve these results and showed overfitting. Conclusions: The mock tests do anticipate the Saber~11° global score, but only after calibration, because their raw scores underestimate it. To prioritize support, the study produced a strategy with three action priorities (in 2026: high, 33\,\%; medium, 17\,\%; and low, 50\,\%) for students, weeks before they sit the Saber~11° exam, based on the two mock tests. This strategy can be applied using only their average and showed favorable results compared with the company's criterion, although, with 13 at-risk students, the statistical evidence is still limited and must be confirmed with more students.
 	
 	\textit{Index Terms}---Saber 11°, mock tests, machine learning, early warning, temporal validation.
 \end{otherlanguage}
@@ -136,7 +136,7 @@ La prueba Saber~11° resume el aprendizaje de la educación media en un puntaje 
 
 Por otro lado, una de las razones fuerte es la de anticipar, y es la que nos interesa en nuestra investigación. La minería de datos educativos ha mostrado que los registros que una institución ya tiene permiten predecir el desempeño y actuar antes \parencite{romero2020educational}, siempre que se defina con precisión qué se predice y cómo se valida \parencite{alyahyan2020predicting}. En Colombia, Timarán-Pereira et~al. \parencite{timaran2019arboles} aplicaron árboles de decisión a un repositorio de resultados de Saber~11° para identificar patrones asociados al buen o mal desempeño de estudiantes de bachillerato. Un sistema de alerta, además, solo es útil si acierta con quienes necesitan apoyo y no marca en exceso a quienes no lo necesitan \parencite{bowers2013dropout}.
 
-En la I.E.T.A. Juan Domínguez Romero de Caracolí, la empresa entrega el resultado de cada simulacro de acuerdo al nivel de desempeño (I/1, M/2 o S/3). Hasta ahora nadie había comprobado si esos puntajes y niveles anticipan bien el resultado oficial. Esta investigación responde dos preguntas: (1) ¿qué tan bien estiman los simulacros el puntaje global de Saber~11°?, y (2) ¿qué regla de decisión permite a la institución priorizar el refuerzo con menos errores que la clasificación de la empresa? El propósito es construir y validar, con datos de la propia institución, un modelo que responda ambas preguntas y que pueda traducirse en una regla de decisión aplicable por la institución educativa. La variable objetivo es SB11\_GLOBAL.
+En la I.E.T.A. Juan Domínguez Romero de Caracolí, la empresa entrega el resultado de cada simulacro de acuerdo con tres niveles de desempeño: nivel~1 (insuficiente), nivel~2 (medio) y nivel~3 (superior). Hasta ahora nadie había comprobado si esos puntajes y niveles anticipan bien el resultado oficial. Esta investigación responde dos preguntas: (1) ¿qué tan bien estiman los simulacros el puntaje global de Saber~11°?, y (2) ¿qué regla de decisión permite a la institución priorizar el refuerzo con menos errores que la clasificación de la empresa? El propósito es construir y validar, con datos de la propia institución, un modelo que responda ambas preguntas y que pueda traducirse en una regla de decisión aplicable por la institución educativa. La variable objetivo es SB11\_GLOBAL.
 
 %==================  DATOS
 \section{Datos y síntesis del análisis exploratorio}
@@ -168,7 +168,7 @@ Para el análisis se emplearon las bases de modelos previamente anonimizadas 202
     \label{fig:nivel}
 \end{figure}
 
-\textit{La regla actual y la tarea de clasificación.} La figura~\ref{fig:nivel} muestra que los niveles de la empresa ordenan a los estudiantes, pero el nivel I/1 agrupa a casi dos de cada tres y mezcla puntajes oficiales de 167 a 303. Esa clasificación es la regla experta que el modelo debe superar. También muestra que quienes faltaron a un simulacro obtuvieron 23 puntos menos (\textit{d}~=~$-0{,}62$), por lo que la inasistencia se trata como una alerta adicional y no se borra del análisis.
+\textit{La regla actual y la tarea de clasificación.} La figura~\ref{fig:nivel} muestra que los niveles de la empresa ordenan a los estudiantes, pero el nivel~1 agrupa a casi dos de cada tres y mezcla puntajes oficiales de 167 a 303. Esa clasificación es la regla experta que el modelo debe superar. También muestra que quienes faltaron a un simulacro obtuvieron 23 puntos menos (\textit{d}~=~$-0{,}62$), por lo que la inasistencia se trata como una alerta adicional y no se borra del análisis.
 
 \textit{Consideraciones éticas.} El tratamiento de los datos se ajustó a la Ley Estatutaria 1581 de 2012 sobre protección de datos personales \parencite{ley1581}, en particular a sus principios de finalidad, acceso y circulación restringida, seguridad y confidencialidad. Como la mayoría de los estudiantes de grado 11° son menores de edad, se atendió además la protección reforzada que esa ley establece para los datos de niños, niñas y adolescentes. Los nombres se reemplazaron por códigos (E001, E002, \ldots) antes del análisis; la tabla que vincula códigos y nombres quedó bajo custodia de la institución y no se distribuyó. Los resultados se informan solo de forma agregada y ningún dato individual se publica. El rector de la institución avaló el uso de los datos en esta investigación, con la condición de que no apareciera el nombre de ningún estudiante; por eso las bases que acompañan la investigación solo contienen códigos.
 
@@ -177,9 +177,9 @@ Para el análisis se emplearon las bases de modelos previamente anonimizadas 202
 
 \subsection{Tareas de predicción}
 
-Se plantearon dos tareas supervisadas sobre la misma base. En la regresión, el objetivo es SB11\_GLOBAL. En la clasificación, el objetivo es si el estudiante queda en el cuartil inferior de Saber~11° de su propio año (riesgo~=~1). Se eligió una definición relativa para que la etiqueta señale, en cada promoción, al grupo de menor desempeño y mantenga una prevalencia estable entre años. El cuartil define quién está en riesgo, no cuántos estudiantes reciben apoyo: ese número lo determina el umbral de decisión, que favorece la sensibilidad porque omitir a un estudiante en riesgo se considera más costoso que reforzar a uno que no lo necesitaba (Anexo~B). Por eso el grupo con refuerzo resulta mayor que el cuartil. La prevalencia de la clase positiva es del 26,7\,\% en Train y del 25,0\,\% en Test.
+Se plantearon dos tareas supervisadas sobre la misma base. En la regresión, el objetivo es SB11\_GLOBAL. En la clasificación, el objetivo es si el estudiante queda en el cuartil inferior de Saber~11° de su propio año (riesgo~=~1). Se eligió una definición relativa para que la etiqueta señale, en cada promoción, al grupo de menor desempeño y mantenga una prevalencia estable entre años. El número de estudiantes que reciben apoyo lo determina el umbral de decisión, que favorece la sensibilidad porque omitir a un estudiante en riesgo se considera más costoso que reforzar a uno que no lo necesitaba (Anexo~B). Por eso el grupo con refuerzo resulta mayor que el cuartil. La prevalencia de la clase positiva es del 26,7\,\% en Train y del 25,0\,\% en Test.
 
-Conviene distinguir las dos tareas. El puntaje global no se clasifica: se estima con la regresión y se evalúa con MAE, RMSE y $R^2$. La clasificación es binaria (riesgo~=~1 o riesgo~=~0) y por eso se evalúa con métricas para dos clases. La regla de la empresa se llevó a esa misma forma: el nivel I/1 cuenta como riesgo, y los niveles M/2 y S/3, como sin riesgo. Las tres prioridades de la sección IV-C no son clases del modelo; se obtienen después, al aplicar dos cortes a la probabilidad que entrega el clasificador binario.
+Conviene distinguir las dos tareas. El puntaje global no se clasifica: se estima con la regresión y se evalúa con MAE, RMSE y $R^2$. La clasificación es binaria (riesgo~=~1 o riesgo~=~0) y por eso se evalúa con métricas para dos clases. La regla de la empresa se llevó a esa misma forma: el nivel~1 cuenta como riesgo, y los niveles~2 y~3, como sin riesgo. Las tres prioridades de la sección IV-C no son clases del modelo; se obtienen después, al aplicar dos cortes a la probabilidad que entrega el clasificador binario.
 
 \subsection{Separación de los datos}
 
@@ -204,19 +204,17 @@ Todos los modelos se implementaron en Python con scikit-learn \parencite{pedrego
 \toprule
 \textbf{Tarea} & \textbf{Modelo} & \textbf{Predictores e hiperparámetros} \\
 \midrule
-\multirow{5}{*}{Regresión}
- & Línea base & Media de SB11\_GLOBAL en Train \\
+\multirow{4}{*}{Regresión}
  & Regla experta & Puntaje bruto de S2 como estimación \\
  & Regresión lineal & Promedio de S1 y S2 \\
  & Ridge & 10 áreas estandarizadas; $\alpha$ entre $10^{-2}$ y $10^{3}$ por validación cruzada \parencite{hastie2009elements} \\
- & Random Forest & 10 áreas; 200 árboles; profundidad $\in$ \{2, 3, sin límite\}; hoja mínima $\in$ \{1, 5\} \parencite{breiman2001random} \\
+ & \shortstack[l]{Random Forest\\(RF Regressor)} & 10 áreas; 200 árboles; profundidad $\in$ \{2, 3, sin límite\}; hoja mínima $\in$ \{1, 5\} \parencite{breiman2001random} \\
 \midrule
-\multirow{5}{*}{\shortstack[l]{Clasifi-\\cación}}
- & Línea base & Clase mayoritaria (nadie en riesgo) \\
- & Regla experta & Nivel de la empresa en S2: I/1~=~riesgo; M/2 y S/3~=~sin riesgo \\
+\multirow{4}{*}{\shortstack[l]{Clasifi-\\cación}}
+ & Regla experta & Nivel de la empresa en S2: nivel~1~=~riesgo; niveles~2 y~3~=~sin riesgo \\
  & Logística & Promedio de S1 y S2 estandarizado \\
  & Logística L2 & 10 áreas estandarizadas; $C$ entre $10^{-2}$ y $10^{2}$ \\
- & Random Forest & 10 áreas; clases balanceadas; misma rejilla que en regresión \\
+ & \shortstack[l]{Random Forest\\(RF Classifier)} & 10 áreas; clases balanceadas; misma rejilla que en regresión \\
 \bottomrule
 \end{tabularx}
 \caption{Algoritmos comparados.}
@@ -225,7 +223,7 @@ Todos los modelos se implementaron en Python con scikit-learn \parencite{pedrego
 
 \subsection{Métricas}
 
-En regresión se reportan el error medio absoluto (MAE, en puntos de la escala), la raíz del error cuadrático medio (RMSE) y $R^2$. En clasificación, como la clase positiva es minoritaria, la exactitud (\textit{accuracy}) no se usa para elegir el modelo: un clasificador que declara a todos \enquote{sin riesgo} obtiene 0,75 sin detectar a nadie. Se usan el área bajo la curva ROC \parencite{fawcett2006roc}, el área bajo la curva precisión--sensibilidad, más informativa con clases desbalanceadas \parencite{saito2015precision}, la exactitud balanceada, la sensibilidad, la especificidad, la precisión y F1. En regresión, un modelo complejo solo se prefiere si mejora al lineal en al menos dos puntos de MAE en ambos sentidos de validación y no muestra sobreajuste. En clasificación, los modelos se compararon en este orden: primero, la sensibilidad en el umbral de decisión, porque omitir a un estudiante en riesgo es el error más costoso; después, la exactitud balanceada; y, por último, la estabilidad, medida por la brecha entre Train y Test y por el desempeño al invertir los años. Ante resultados equivalentes, se prefirió el modelo más sencillo. La incertidumbre se cuantificó con intervalos de confianza del 95\,\% de Clopper--Pearson para la sensibilidad y la especificidad \parencite{clopper1934}, y con \textit{bootstrap} percentil (2000 remuestreos de Test) para el MAE y el AUC \parencite{efron1993}. La comparación con la regla de la empresa, hecha sobre los mismos estudiantes, se evaluó con la prueba exacta de McNemar \parencite{mcnemar1947}.
+En regresión se reportan el error medio absoluto (MAE, en puntos de la escala), la raíz del error cuadrático medio (RMSE) y $R^2$. En clasificación, como la clase positiva es minoritaria (un clasificador que declara a todos \enquote{sin riesgo} obtiene una exactitud de 0,75 sin detectar a nadie), se usan el área bajo la curva ROC \parencite{fawcett2006roc}, el área bajo la curva precisión--sensibilidad, más informativa con clases desbalanceadas \parencite{saito2015precision}, la exactitud balanceada, la sensibilidad, la especificidad, la precisión y F1. En regresión, un modelo complejo solo se prefiere si mejora al lineal en al menos dos puntos de MAE en ambos sentidos de validación y no muestra sobreajuste. En clasificación, los modelos se compararon en este orden: primero, la sensibilidad en el umbral de decisión, porque omitir a un estudiante en riesgo es el error más costoso; después, la exactitud balanceada; y, por último, la estabilidad, medida por la brecha entre Train y Test y por el desempeño al invertir los años. Ante resultados equivalentes, se prefirió el modelo más sencillo. La incertidumbre se cuantificó con intervalos de confianza del 95\,\% de Clopper--Pearson para la sensibilidad y la especificidad \parencite{clopper1934}, y con \textit{bootstrap} percentil (2000 remuestreos de Test) para el MAE y el AUC \parencite{efron1993}. La comparación con la regla de la empresa, hecha sobre los mismos estudiantes, se evaluó con la prueba exacta de McNemar \parencite{mcnemar1947}.
 
 \subsection{Interpretabilidad}
 
@@ -241,26 +239,36 @@ El código, las bases anonimizadas y la herramienta de priorización están disp
 \begin{table*}[!t]
 \centering
 \small
-\begin{tabular}{@{}lccccc@{}}
+\begin{tabular}{@{}lcccc@{}}
 \toprule
-\textbf{Modelo} & \textbf{MAE} & \textbf{AUC} & \textbf{Sensibilidad [IC 95\,\%]} & \textbf{Especificidad [IC 95\,\%]} & \textbf{Exact. balanceada} \\
+\multicolumn{5}{@{}l}{\textit{(a) Regresión: estimación de SB11\_GLOBAL (0--500)}} \\
 \midrule
-Línea base & 27,7 & 0,50 & 0,00 [0,00; 0,25] & 1,00 [0,91; 1,00] & 0,50 \\
-Regla experta (empresa) & 33,5 & 0,67 & 0,85 [0,55; 0,98] & 0,49 [0,32; 0,65] & 0,67 \\
-Promedio S1-S2 (lineal / logística) & 18,1 & 0,87 & 1,00 [0,75; 1,00] & 0,67 [0,50; 0,81] & 0,83 \\
-10 áreas (Ridge / logística L2) & 16,4 & 0,87 & 0,92 [0,64; 1,00] & 0,69 [0,52; 0,83] & 0,81 \\
-Random Forest $\cdot$ 10 áreas & 15,2 & 0,87 & 0,77 [0,46; 0,95] & 0,72 [0,55; 0,85] & 0,74 \\
+\textbf{Modelo} & \textbf{MAE} & \textbf{RMSE} & \textbf{$\boldsymbol{R^2}$} & \\
+\midrule
+Regla experta (puntaje bruto de S2) & 33,5 & 43,6 & $-0{,}69$ & \\
+Regresión lineal $\cdot$ promedio S1-S2 & 18,1 & 22,4 & 0,55 & \\
+Ridge $\cdot$ 10 áreas & 16,4 & 21,7 & 0,58 & \\
+RF Regressor $\cdot$ 10 áreas & 15,2 & 19,8 & 0,65 & \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{(b) Clasificación: riesgo de quedar en el cuartil inferior (sí o no)}} \\
+\midrule
+\textbf{Modelo} & \textbf{AUC} & \textbf{Sensibilidad [IC 95\,\%]} & \textbf{Especificidad [IC 95\,\%]} & \textbf{Exact. balanceada} \\
+\midrule
+Regla experta (nivel~1) & --- & 0,85 [0,55; 0,98] & 0,49 [0,32; 0,65] & 0,67 \\
+Regresión logística $\cdot$ promedio S1-S2 & 0,87 & 1,00 [0,75; 1,00] & 0,67 [0,50; 0,81] & 0,83 \\
+Logística L2 $\cdot$ 10 áreas & 0,87 & 0,92 [0,64; 1,00] & 0,69 [0,52; 0,83] & 0,81 \\
+RF Classifier $\cdot$ 10 áreas & 0,87 & 0,77 [0,46; 0,95] & 0,72 [0,55; 0,85] & 0,74 \\
 \bottomrule
 \end{tabular}
-\caption{Resultados principales en Test (año 2026, \textit{n}~=~52; 13 estudiantes en riesgo y 39 sin riesgo). Intervalos de Clopper--Pearson. El detalle de Train y Test está en el Anexo~C.}
+\caption{Resultados principales en Test (año 2026, \textit{n}~=~52; 13 estudiantes en riesgo y 39 sin riesgo). Panel (a): modelos de regresión; panel (b): modelos de clasificación. La regla experta no tiene AUC porque es una clasificación fija, sin un umbral que se pueda variar. Intervalos de Clopper--Pearson. El detalle de Train y Test está en el Anexo~C.}
 \label{tb:resultados}
 \end{table*}
 
-Los tres modelos entrenados superan con claridad a la línea base y a la regla experta (tabla~\ref{tb:resultados}). Usar el puntaje bruto de S2 como estimación es incluso peor que predecir la media (MAE de 33,5 frente a 27,7), lo que confirma que los simulacros deben calibrarse. Los tres modelos entrenados alcanzan el mismo AUC en Test (0,87). Random Forest obtiene el menor MAE en esta dirección, pero sobreajusta: su error en Train es de 11,1 puntos frente a 15,2 en Test, su AUC cae de 0,97 a 0,87 y, en el sentido inverso, su MAE (26,0) es peor que el del modelo lineal (23,1).
+Los tres modelos entrenados superan con claridad a la regla experta (tabla~\ref{tb:resultados}). El puntaje bruto de S2, usado como estimación, tiene un MAE de 33,5 puntos, lo que confirma que los simulacros deben calibrarse. Los tres modelos entrenados alcanzan el mismo AUC en Test (0,87). Random Forest obtiene el menor MAE en esta dirección, pero sobreajusta: su error en Train es de 11,1 puntos frente a 15,2 en Test, su AUC cae de 0,97 a 0,87 y, en el sentido inverso, su MAE (26,0) es peor que el del modelo lineal (23,1).
 
 Por eso se eligió el modelo más sencillo, con el promedio de S1 y S2: no muestra sobreajuste (MAE de 19,3 en Train y 18,1 en Test, con IC 95\,\% de 14,6 a 21,7 en Test), es estable en el sentido inverso (AUC~=~0,82, el mismo valor que obtiene en Train) y detectó a los 13 estudiantes en riesgo de Test; su AUC en Test es de 0,87 (IC 95\,\%: 0,77--0,95). La sensibilidad de 1,00 tiene un intervalo de 0,75 a 1,00, de modo que, con 13 casos positivos, no se puede descartar que el modelo omita a algunos estudiantes en otro año. Al incluir a los estudiantes con un simulacro faltante, imputado dentro del \textit{pipeline}, el modelo mantuvo un AUC de 0,86 y un MAE de 18,5.
 
-Los intervalos de especificidad del modelo (0,50--0,81) y de la regla de la empresa (0,32--0,65) se solapan, por lo que compararlos por separado no basta. Como ambos clasificaron a los mismos 52 estudiantes, la comparación se hizo de forma pareada: el modelo acertó en 9 casos en los que la regla falló (2 estudiantes en riesgo y 7 sin riesgo), y la regla no acertó en ningún caso en que el modelo fallara (prueba exacta de McNemar, \textit{p}~=~0,004). En la misma línea, la diferencia de AUC entre el modelo y la regla fue de 0,20 (IC \textit{bootstrap} 95\,\%: 0,08--0,33).
+Los intervalos de especificidad del modelo (0,50--0,81) y de la regla de la empresa (0,32--0,65) se solapan, por lo que compararlos por separado no basta. Como ambos clasificaron a los mismos 52 estudiantes, la comparación se hizo de forma pareada: el modelo acertó en 9 casos en los que la regla falló (2 estudiantes en riesgo y 7 sin riesgo), y la regla no acertó en ningún caso en que el modelo fallara (prueba exacta de McNemar, \textit{p}~<~0,01). Sin embargo, la sensibilidad de la regla (0,85) queda dentro del intervalo de confianza del modelo (0,75--1,00), de modo que en esa métrica no hay evidencia de diferencia.
 
 \subsection{Interpretación del modelo}
 
@@ -269,7 +277,7 @@ Con $\bar{S}=(\text{S1}+\text{S2})/2$, la ecuación de regresión ajustada en Tr
 \label{eq:modelo}
 \widehat{\text{SB11}} = 45{,}7 + 0{,}906\,\bar{S}.
 \end{equation}
-La pendiente es significativa (IC 95\,\%: 0,69--1,12; \textit{p}~<~0,001; $R^2$~=~0,63): por cada 10 puntos adicionales en el promedio de los simulacros, el puntaje esperado en Saber~11° aumenta unos 9 puntos. El intercepto positivo y la pendiente cercana a 1 indican que la calibración consiste, sobre todo, en sumar al simulacro los puntos que este subestima. En la versión logística, cada 10 puntos adicionales en $\bar{S}$ multiplican las probabilidades (\textit{odds}) de quedar en el cuartil inferior por 0,63 (IC 95\,\%: 0,45--0,88; \textit{p}~=~0,006).
+La pendiente es significativa (IC 95\,\%: 0,69--1,12; \textit{p}~<~0,001; $R^2$~=~0,63): por cada 10 puntos adicionales en el promedio de los simulacros, el puntaje esperado en Saber~11° aumenta unos 9 puntos. El intercepto positivo y la pendiente cercana a 1 indican que la calibración consiste, sobre todo, en sumar al simulacro los puntos que este subestima. En la versión logística, cada 10 puntos adicionales en $\bar{S}$ multiplican las probabilidades (\textit{odds}) de quedar en el cuartil inferior por 0,63 (IC 95\,\%: 0,45--0,88; \textit{p}~<~0,01).
 
 Al separar los dos simulacros en una regresión con ambos predictores, el peso recae en S2 (coeficiente de 0,70; IC 95\,\%: 0,50--0,90; \textit{p}~<~0,001), mientras que S1 no resulta significativo una vez se conoce S2 (0,16; IC 95\,\%: $-0{,}06$ a 0,39; \textit{p}~=~0,14). S1 conserva valor práctico porque permite emitir una alerta preliminar antes de S2.
 
@@ -311,11 +319,11 @@ En Test, la regla asignó 17 estudiantes a prioridad alta, 9 a media y 26 a baja
 
 \subsection{¿Anticipan los simulacros el resultado oficial?}
 
-El objetivo principal fue la indagación y efectos de anticipar Saber~11° de los simulacros contratados por la institución. Sí sirven, pero no tal como los entrega la empresa: su puntaje bruto queda entre 22 y 30 puntos por debajo del oficial, y usarlo directamente produce un error mayor que el de predecir la media (MAE de 33,5 frente a 27,7). Una vez calibrados, el error baja a 18,1 puntos. Este error es útil para ordenar a los estudiantes y priorizarlos, pero no para anunciarle a cada uno un puntaje exacto: con un RMSE de 22,4 en Test, la predicción individual puede desviarse varias decenas de puntos.
+El objetivo principal fue la indagación y efectos de anticipar Saber~11° de los simulacros contratados por la institución. Sí sirven, pero no tal como los entrega la empresa: su puntaje bruto queda entre 22 y 30 puntos por debajo del oficial, y usarlo directamente produce un MAE de 33,5 puntos. Una vez calibrados, el error baja a 18,1 puntos. Este error es útil para ordenar a los estudiantes y priorizarlos, pero no para anunciarle a cada uno un puntaje exacto: con un RMSE de 22,4 en Test, la predicción individual puede desviarse varias decenas de puntos.
 
 \subsection{¿Prioriza mejor el modelo que la regla actual?}
 
-El proceso que hoy sigue la institución, reforzar a quienes la empresa clasifica en el nivel I/1, es el antecedente directo de este trabajo y la referencia con la que se comparó el modelo. Este nivel agrupa a casi dos de cada tres estudiantes y marcó como \enquote{en riesgo} a 20 de los 39 que no lo estaban. El modelo cubrió a los 13 estudiantes en riesgo, frente a 11 de la regla, con 5 cupos de refuerzo menos (26 frente a 31). La diferencia no se explica por azar: en la comparación pareada, el modelo acertó en 9 casos en que la regla falló y nunca ocurrió lo contrario (\textit{p}~=~0,004). Para la institución, esto significa reforzar a menos estudiantes que no lo necesitan sin dejar por fuera a quienes sí.
+El proceso que hoy sigue la institución, reforzar a quienes la empresa clasifica en el nivel~1, es el antecedente directo de este trabajo y la referencia con la que se comparó el modelo. Este nivel agrupa a casi dos de cada tres estudiantes y marcó como \enquote{en riesgo} a 20 de los 39 que no lo estaban. El modelo cubrió a los 13 estudiantes en riesgo, frente a 11 de la regla, con 5 cupos de refuerzo menos (26 frente a 31). En la comparación pareada, el modelo acertó en 9 casos en que la regla falló y nunca ocurrió lo contrario (\textit{p}~<~0,01). Sin embargo, este resultado debe leerse con prudencia: la sensibilidad de la regla (0,85) queda dentro del intervalo de confianza del modelo (0,75--1,00) y, con solo 13 estudiantes en riesgo, la potencia estadística es baja. Para la institución, el resultado sugiere que podría reforzar a menos estudiantes que no lo necesitan sin dejar por fuera a quienes sí, pero esto debe confirmarse con más estudiantes y años.
 
 \subsection{Simplicidad frente a complejidad}
 
@@ -333,8 +341,8 @@ Los resultados provienen de dos años de una sola institución, con unos 50 estu
 \section{Conclusiones}
 
 \begin{enumerate}[leftmargin=*]
-    \item \textit{Valor predictivo.} Los simulacros de la empresa anticipan Saber~11° solo después de calibrarlos. La institución no debería interpretar su puntaje bruto como una estimación del resultado oficial, porque lo subestima entre 22 y 30 puntos; la ecuación~\eqref{eq:modelo} corrige ese sesgo y reduce el error de 27,7 a 18,1 puntos.
-    \item \textit{Decisión de refuerzo.} La regla basada en $\bar{S}$ cumple el objetivo de priorizar mejor que la clasificación de la empresa: en 2026 habría cubierto a todos los estudiantes en riesgo con 5 cupos menos, y la diferencia es estadísticamente significativa (\textit{p}~=~0,004). Se recomienda reemplazar el criterio del nivel I/1 por los tres niveles de prioridad propuestos.
+    \item \textit{Valor predictivo.} Los simulacros de la empresa anticipan Saber~11° solo después de calibrarlos. La institución no debería interpretar su puntaje bruto como una estimación del resultado oficial, porque lo subestima entre 22 y 30 puntos; la ecuación~\eqref{eq:modelo} corrige ese sesgo y reduce el error de 33,5 puntos (puntaje bruto de S2) a 18,1.
+    \item \textit{Decisión de refuerzo.} La regla basada en $\bar{S}$ mostró resultados favorables frente a la clasificación de la empresa: en 2026 habría cubierto a todos los estudiantes en riesgo con 5 cupos menos y cometió menos errores en la comparación pareada (\textit{p}~<~0,01). Sin embargo, la sensibilidad de la empresa queda dentro del intervalo de confianza del modelo, por lo que todavía no hay evidencia estadística suficiente para recomendar que reemplace el criterio del nivel~1. La regla debe validarse con más estudiantes antes de adoptarla.
     \item \textit{Elección del modelo.} Con muestras de unos 50 estudiantes por año, la estabilidad pesa más que el ajuste: un modelo de una sola variable igualó a los modelos complejos en Test y no sobreajustó. Esto permite aplicar la regla sin programas especializados.
     \item \textit{Calidad de los simulacros.} S2 concentra la información predictiva, y Lectura crítica es el área que más aporta, mientras que S1 añade poco una vez se conoce S2. Para la institución, esto sugiere pedirle a la empresa que S1 tenga mayor alineación con la prueba oficial o usarlo solo como alerta preliminar.
     \item \textit{Alcance y trabajo futuro.} La evidencia es local y los intervalos son amplios. El siguiente paso es aplicar la regla al año 2027 antes de conocer el resultado oficial y contrastarla después (validación prospectiva), recalibrar los cortes cada año con los nuevos datos y evaluar la calibración de las probabilidades.
@@ -429,7 +437,7 @@ Se asumió que dejar sin refuerzo a un estudiante en riesgo (falso negativo) es 
     \label{fig:confusion}
 \end{figure}
 
-Con el umbral de decisión, el modelo asignó refuerzo a 26 de los 52 estudiantes de 2026. Ese grupo incluye a los 13 que terminaron en el cuartil inferior (ningún falso negativo) y a 13 que no lo necesitaban. La regla de la empresa (nivel I/1) habría asignado refuerzo a 31 estudiantes, dejado por fuera a 2 en riesgo y marcado a 20 que no lo estaban (figura~\ref{fig:confusion}). En términos prácticos, el modelo protege a todos los estudiantes en riesgo con 5 cupos de refuerzo menos.
+Con el umbral de decisión, el modelo asignó refuerzo a 26 de los 52 estudiantes de 2026. Ese grupo incluye a los 13 que terminaron en el cuartil inferior (ningún falso negativo) y a 13 que no lo necesitaban. La regla de la empresa (nivel~1) habría asignado refuerzo a 31 estudiantes, dejado por fuera a 2 en riesgo y marcado a 20 que no lo estaban (figura~\ref{fig:confusion}). En términos prácticos, el modelo protege a todos los estudiantes en riesgo con 5 cupos de refuerzo menos.
 
 \subsection*{B-4. Regla de tres prioridades}
 
@@ -454,7 +462,7 @@ Baja  & $> 202{,}4$       & 26 & 0 (0\,\%)  & 261,2 \\
 
 La ruta de uso queda así: después de S1 se emite una alerta preliminar; después de S2 se calcula el promedio y se asigna la prioridad; la inasistencia a cualquiera de los simulacros sube la prioridad un nivel; y, cuando llega el resultado oficial, el modelo se reentrena sumando los datos del nuevo año.
 
-\section*{Anexo C. Métricas, línea base y sobreajuste}
+\section*{Anexo C. Métricas y sobreajuste}
 \markboth{Anexo C}{Anexo C}
 \setcounter{table}{0}\renewcommand{\thetable}{C-\Roman{table}}
 \setcounter{figure}{0}\renewcommand{\thefigure}{C\arabic{figure}}
@@ -468,11 +476,10 @@ La ruta de uso queda así: después de S1 se emite una alerta preliminar; despu�
 \toprule
 \textbf{Modelo} & \textbf{MAE Train} & \textbf{MAE Test} & \textbf{Brecha} & \textbf{RMSE Test} & \textbf{$\boldsymbol{R^2}$ Train} & \textbf{$\boldsymbol{R^2}$ Test} & \textbf{MAE inverso} \\
 \midrule
-Línea base (media) & 36,2 & 27,7 & $-8{,}5$ & 33,6 & 0,00 & 0,00 & 36,1 \\
 Regla experta (S2 bruto) & 30,6 & 33,5 & 2,8 & 43,6 & 0,27 & $-0{,}69$ & 30,6 \\
 Lineal $\cdot$ promedio S1-S2 & 19,3 & 18,1 & $-1{,}2$ & 22,4 & 0,63 & 0,55 & 23,1 \\
 Ridge $\cdot$ 10 áreas & 17,6 & 16,4 & $-1{,}2$ & 21,7 & 0,69 & 0,58 & 23,7 \\
-Random Forest $\cdot$ 10 áreas & 11,1 & 15,2 & 4,1 & 19,8 & 0,88 & 0,65 & 26,0 \\
+RF Regressor $\cdot$ 10 áreas & 11,1 & 15,2 & 4,1 & 19,8 & 0,88 & 0,65 & 26,0 \\
 \bottomrule
 \end{tabular}
 \caption{Regresión de SB11\_GLOBAL. Train~=~2025, Test~=~2026; última columna: sentido inverso (Train 2026~$\rightarrow$~Test 2025).}
@@ -499,14 +506,13 @@ El modelo lineal y Ridge tienen errores parecidos en Train y en Test, lo que ind
 \toprule
 \textbf{Modelo} & \textbf{AUC Train} & \textbf{AUC Test} & \textbf{AUC-PR} & \textbf{Exact. bal.} & \textbf{Sens.} & \textbf{Espec.} & \textbf{Prec.} & \textbf{F1} \\
 \midrule
-Línea base (mayoritaria) & 0,50 & 0,50 & 0,25 & 0,50 & 0,00 & 1,00 & 0,00 & 0,00 \\
-Regla experta (I/1) & 0,71 & 0,67 & 0,34 & 0,67 & 0,85 & 0,49 & 0,35 & 0,50 \\
+Regla experta (nivel~1) & --- & --- & --- & 0,67 & 0,85 & 0,49 & 0,35 & 0,50 \\
 Logística $\cdot$ promedio & 0,82 & 0,87 & 0,62 & 0,83 & 1,00 & 0,67 & 0,50 & 0,67 \\
 Logística L2 $\cdot$ 10 áreas & 0,86 & 0,87 & 0,63 & 0,81 & 0,92 & 0,69 & 0,50 & 0,65 \\
-Random Forest $\cdot$ 10 áreas & 0,97 & 0,87 & 0,73 & 0,74 & 0,77 & 0,72 & 0,48 & 0,59 \\
+RF Classifier $\cdot$ 10 áreas & 0,97 & 0,87 & 0,73 & 0,74 & 0,77 & 0,72 & 0,48 & 0,59 \\
 \bottomrule
 \end{tabular}
-\caption{Clasificación del riesgo (cuartil inferior). Métricas de Test con el umbral elegido en Train.}
+\caption{Clasificación del riesgo (cuartil inferior). Métricas de Test con el umbral elegido en Train. La regla experta no tiene AUC ni AUC-PR porque es una clasificación fija.}
 \label{tb:clasificacion}
 \end{table*}
 
@@ -522,9 +528,9 @@ La tabla~\ref{tb:clasificacion} compara los clasificadores y la figura~\ref{fig:
 \subsection*{C-3. Lectura de los resultados}
 
 \begin{itemize}
-    \item \textit{Métricas adecuadas.} La línea base alcanza la misma exactitud que el modelo elegido (0,75) sin detectar a ningún estudiante en riesgo. Por eso la elección se basa en la sensibilidad, la exactitud balanceada y las áreas bajo las curvas \parencite{saito2015precision}.
+    \item \textit{Métricas adecuadas.} Un clasificador que declara a todos \enquote{sin riesgo} alcanza la misma exactitud que el modelo elegido (0,75) sin detectar a ningún estudiante en riesgo. Por eso la elección se basa en la sensibilidad, la exactitud balanceada y las áreas bajo las curvas \parencite{saito2015precision}.
     \item \textit{Sobreajuste.} La logística con el promedio no sobreajusta: su AUC es de 0,82 en Train y de 0,87 en Test. Random Forest, en cambio, baja de 0,97 en Train a 0,87 en Test.
-    \item \textit{Comparación con la regla experta.} El modelo elegido tiene una sensibilidad de 1,00 frente a 0,85, una especificidad de 0,67 frente a 0,49 y una precisión de 0,50 frente a 0,35 (figura~\ref{fig:roc}), y reduce los falsos positivos de 20 a 13. Como los intervalos individuales se solapan, la diferencia se respalda con la prueba pareada de McNemar (\textit{p}~=~0,004).
+    \item \textit{Comparación con la regla experta.} El modelo elegido tiene una sensibilidad de 1,00 frente a 0,85, una especificidad de 0,67 frente a 0,49 y una precisión de 0,50 frente a 0,35 (figura~\ref{fig:roc}), y reduce los falsos positivos de 20 a 13. La prueba pareada de McNemar favorece al modelo (\textit{p}~<~0,01), pero los intervalos individuales se solapan y la sensibilidad de la regla queda dentro del intervalo del modelo, por lo que la diferencia debe confirmarse con más datos.
     \item \textit{Robustez.} Al invertir los años, la logística con el promedio obtiene un AUC de 0,82. Con los 112 estudiantes, imputando dentro del \textit{pipeline}, el AUC es de 0,86, con una sensibilidad de 0,86 y una especificidad de 0,76.
 \end{itemize}
 
@@ -550,12 +556,12 @@ AUC & Área bajo la curva ROC (\textit{area under the curve}). \\
 AUC-PR & Área bajo la curva precisión--sensibilidad (\textit{precision--recall}). \\
 F1 & Media armónica de la precisión y la sensibilidad. \\
 I.E.T.A. & Institución Educativa Técnica Agrícola. \\
-I/1, M/2, S/3 & Niveles de desempeño que la empresa asigna en cada simulacro. \\
 IC 95\,\% & Intervalo de confianza del 95\,\%. \\
 ICFES & Instituto Colombiano para la Evaluación de la Educación. \\
 IEEE & \textit{Institute of Electrical and Electronics Engineers}; formato del artículo. \\
 L2 & Penalización por la suma de los coeficientes al cuadrado (regresión Ridge y logística L2). \\
 MAE & Error medio absoluto (\textit{mean absolute error}), en puntos. \\
+Nivel 1, 2, 3 & Niveles de desempeño que la empresa asigna en cada simulacro: insuficiente, medio y superior. \\
 RMSE & Raíz del error cuadrático medio (\textit{root mean squared error}). \\
 ROC & Curva característica operativa del receptor (\textit{receiver operating characteristic}). \\
 $R^2$ & Coeficiente de determinación. \\
